@@ -9,39 +9,45 @@ const navItems = [
 const copy = {
   en: {
     consult: "Discuss Project",
-    profile: "Digital systems built for real business workflows",
+    profile: "Digital systems for real business workflows",
     home: {
       overline: "Nexora Technology",
-      lead: "We help companies turn scattered operations into one clear digital system: website, dashboard, workflow, and product experience built to launch fast and scale with confidence.",
-      primary: "See Product Options",
-      secondary: "Book Discovery Call",
-      social: "Start with a clear roadmap",
-      who: "Business-first delivery",
-      title: "Technology That Solves the Operational Work",
-      intro: "Nexora works like a product partner, not just a vendor. We map the business goal, define the most valuable release, then build clean digital tools your team can actually operate every day.",
-      learn: "See How We Work",
-      specialization: "What clients get",
-      capabilities: "Focused Delivery Areas",
-      capabilityLead: "Every engagement is scoped around measurable business outcomes: faster operations, clearer data, better customer experience, and a system that is easier to maintain.",
+      lead: "Nexora helps businesses turn scattered workflows into clear, connected digital systems. From consulting and software development to dashboards, integrations, and support, every solution is built around how your team actually works.",
+      primary: "Start a Consultation",
+      secondary: "Explore Solutions",
+      social: "Start from a clear digital foundation",
+      who: "Built for business clarity",
+      title: "Technology partner for teams that need systems, not just screens",
+      intro: "We help companies understand their operational gaps, define the right first scope, and build digital tools that are practical to run every day. The goal is simple: cleaner workflows, clearer data, and a system your team can trust.",
+      learn: "See how Nexora works",
+      specialization: "What we deliver",
+      capabilities: "Focused Digital Solutions",
+      capabilityLead: "Our work covers IT consulting, custom software, ERP-style workflows, dashboards, websites, mobile apps, integrations, and managed support.",
     },
     about: {
-      summary: "Our Summary",
-      established: "Established 2024",
-      title: "A Product Team for Practical Digital Growth",
-      text: "PT Nexora helps businesses define, design, and launch digital products with clear priorities. We focus on the work that moves the business first, then build the technology around it.",
+      summary: "About Us",
+      established: "Technology Team",
+      title: "A practical technology team for growing businesses",
+      text: "Nexora Technology helps businesses plan, build, and improve digital systems based on real operational needs. Our team combines product thinking, software engineering, UI/UX, business analysis, QA, and support so every project has a clear purpose from the first discussion.",
+      teamTitle: "Nexora Team",
+      teamText: "A focused team that translates business needs into clear product scope, readable interfaces, stable code, and support after launch.",
+      peopleTitle: "10+ People Team",
+      peopleText: "Supported by core members and trusted collaborators across development, design, analysis, testing, consulting, and support.",
+      expertiseTitle: "Our Expertise",
+      expertiseText: "Custom software, ERP-style systems, dashboards, workflow automation, websites, mobile apps, system integration, IT consulting, and managed support.",
       vision: "Our Vision",
-      visionText: "To become a trusted product and technology partner for companies that want practical, scalable, and well-managed digital growth.",
+      visionText: "To be a trusted technology partner for businesses that want integrated, scalable, secure, and easy-to-use systems.",
       mission: "Our Mission",
-      missionText: "Deliver digital systems through sharp product thinking, reliable engineering, and user experience that supports daily business execution.",
+      missionText: "To guide clients from analysis and planning to design, development, testing, launch, and support with a process that stays clear.",
     },
     services: {
-      title: "NEXORA APPS ECOSYSTEM",
-      lead: "Choose the digital product your business needs now, then grow it into a complete operating system when the team is ready.",
+      title: "Nexora Apps Ecosystem",
+      lead: "Choose the system your team needs now, then expand it when the workflow is ready.",
       leadSub: "Designed for founders, teams, and SMEs that need useful tools without overbuilding from day one.",
-      primary: "Product Catalog",
+      primary: "Discuss Product Scope",
       secondary: "Customize Workflow",
       itConsult: "Talk to Product Consultant",
-      note: "Start with the right first release. We help you choose the smallest useful scope, then scale the platform based on real usage.",
+      note: "Start with the smallest useful release. We help you choose the right scope first, then scale based on real usage.",
       sidebarLabel: "Applications",
       screenshotLabel: "App Preview",
       pricingCta: "Discuss This Plan",
@@ -55,10 +61,10 @@ const copy = {
     },
     contact: {
       badge: "Get In Touch",
-      title: "Tell us what needs to work better.",
-      lead: "Bring the business problem. We will help shape it into a clear product scope, timeline, and practical next step.",
+      title: "Tell us which workflow needs to work better.",
+      lead: "Share the business problem. We will help shape it into a clear scope, realistic timeline, and practical next step.",
       info: "Contact Info",
-      formTitle: "Start the discovery brief.",
+      formTitle: "Start a short discovery brief",
       messagePlaceholder: "Example: We need a dashboard for sales, inventory, and client follow-up...",
       send: "Send Brief",
       privacy: "By submitting this form, you agree to our",
@@ -73,36 +79,42 @@ const copy = {
     profile: "Sistem digital yang dibangun untuk workflow bisnis nyata",
     home: {
       overline: "Nexora Technology",
-      lead: "Kami membantu bisnis mengubah operasional yang tersebar menjadi satu sistem digital yang jelas: website, dashboard, workflow, dan pengalaman produk yang siap dipakai tim.",
-      primary: "Lihat Pilihan Produk",
-      secondary: "Jadwalkan Diskusi",
-      social: "Mulai dari roadmap yang jelas",
-      who: "Delivery berbasis bisnis",
-      title: "Teknologi yang Menyelesaikan Pekerjaan Operasional",
-      intro: "Nexora bekerja seperti product partner, bukan sekadar vendor. Kami memetakan tujuan bisnis, menentukan rilis paling bernilai, lalu membangun tools digital yang benar-benar bisa dipakai setiap hari.",
-      learn: "Lihat Cara Kerja",
-      specialization: "Yang didapat client",
-      capabilities: "Area Delivery Utama",
-      capabilityLead: "Setiap project disusun dari outcome bisnis yang terukur: operasional lebih cepat, data lebih jelas, customer experience lebih baik, dan sistem lebih mudah dirawat.",
+      lead: "Nexora membantu bisnis mengubah workflow yang tersebar menjadi sistem digital yang jelas dan saling terhubung. Mulai dari konsultasi, software, dashboard, integrasi, sampai support, semuanya dibangun mengikuti cara kerja tim Anda.",
+      primary: "Mulai Konsultasi",
+      secondary: "Lihat Solusi",
+      social: "Bangun sistem digital dari fondasi yang jelas",
+      who: "Dibangun untuk bisnis",
+      title: "Partner teknologi untuk tim yang butuh sistem, bukan sekadar tampilan",
+      intro: "Kami membantu perusahaan membaca kebutuhan operasional, menentukan scope awal yang tepat, lalu membangun tools digital yang mudah dipakai setiap hari. Fokusnya sederhana: workflow lebih rapi, data lebih jelas, dan sistem lebih bisa diandalkan.",
+      learn: "Lihat cara kerja Nexora",
+      specialization: "Yang kami kerjakan",
+      capabilities: "Solusi Digital Terarah",
+      capabilityLead: "Nexora mengerjakan IT consulting, custom software, workflow ERP, dashboard, website, mobile app, integrasi sistem, dan managed support.",
     },
     about: {
-      summary: "Ringkasan Kami",
-      established: "Berdiri Sejak 2024",
-      title: "Product Team untuk Pertumbuhan Digital yang Praktis",
-      text: "PT Nexora membantu bisnis menentukan, merancang, dan meluncurkan produk digital dengan prioritas yang jelas. Kami fokus pada pekerjaan yang paling berdampak untuk bisnis, lalu membangun teknologinya secara rapi.",
+      summary: "Tentang Kami",
+      established: "Technology Team",
+      title: "Tim teknologi praktis untuk bisnis yang ingin tumbuh lebih rapi",
+      text: "Nexora Technology membantu bisnis merencanakan, membangun, dan mengembangkan sistem digital berdasarkan kebutuhan operasional yang nyata. Tim kami menggabungkan product thinking, software engineering, UI/UX, business analysis, QA, dan support agar setiap project punya arah yang jelas sejak diskusi pertama.",
+      teamTitle: "Tim Nexora",
+      teamText: "Tim yang menerjemahkan kebutuhan bisnis menjadi scope produk yang jelas, interface yang mudah dibaca, code yang stabil, dan support setelah sistem berjalan.",
+      peopleTitle: "10+ People Team",
+      peopleText: "Didukung tim inti dan kolaborator terpercaya di bidang development, design, analysis, testing, consulting, dan support.",
+      expertiseTitle: "Expertise Kami",
+      expertiseText: "Custom software, sistem ERP, dashboard, workflow automation, website, mobile app, integrasi sistem, IT consulting, dan managed support.",
       vision: "Visi Kami",
-      visionText: "Menjadi product and technology partner terpercaya bagi bisnis yang ingin bertumbuh secara praktis, scalable, dan terkelola.",
+      visionText: "Menjadi partner teknologi terpercaya untuk bisnis yang membutuhkan sistem digital yang terintegrasi, scalable, aman, dan mudah digunakan.",
       mission: "Misi Kami",
-      missionText: "Menghadirkan sistem digital melalui product thinking yang tajam, engineering yang reliable, dan user experience yang mendukung kerja harian.",
+      missionText: "Mendampingi client dari analisis, perencanaan, desain, development, testing, launch, hingga support dengan proses yang tetap jelas.",
     },
     services: {
-      title: "NEXORA APPS ECOSYSTEM",
-      lead: "Pilih produk digital yang bisnis Anda butuhkan sekarang, lalu kembangkan menjadi operating system lengkap saat tim sudah siap.",
+      title: "Nexora Apps Ecosystem",
+      lead: "Pilih sistem yang tim Anda butuhkan sekarang, lalu kembangkan saat workflow sudah siap.",
       leadSub: "Dirancang untuk founder, tim, dan UMKM yang butuh tools berguna tanpa overbuilding dari hari pertama.",
-      primary: "Katalog Produk",
+      primary: "Diskusikan Scope Produk",
       secondary: "Kustom Workflow",
       itConsult: "Diskusi dengan Product Consultant",
-      note: "Mulai dari rilis pertama yang tepat. Kami bantu pilih scope paling kecil yang tetap berguna, lalu scale berdasarkan penggunaan nyata.",
+      note: "Mulai dari rilis pertama yang paling berguna. Kami bantu menentukan scope awal, lalu scale berdasarkan penggunaan nyata.",
       sidebarLabel: "Aplikasi",
       screenshotLabel: "Tampilan Aplikasi",
       pricingCta: "Diskusikan Paket Ini",
@@ -116,10 +128,10 @@ const copy = {
     },
     contact: {
       badge: "Hubungi Kami",
-      title: "Ceritakan bagian bisnis yang perlu dibuat lebih rapi.",
-      lead: "Bawa masalah bisnisnya. Kami bantu ubah menjadi scope produk, timeline, dan next step yang jelas.",
+      title: "Ceritakan workflow yang perlu dibuat lebih rapi.",
+      lead: "Bawa masalah bisnisnya. Kami bantu ubah menjadi scope produk, timeline realistis, dan next step yang jelas.",
       info: "Info Kontak",
-      formTitle: "Mulai brief discovery.",
+      formTitle: "Mulai brief singkat",
       messagePlaceholder: "Contoh: Kami butuh dashboard untuk sales, stok, dan follow-up client...",
       send: "Kirim Brief",
       privacy: "Dengan mengirim form ini, Anda menyetujui",
@@ -132,43 +144,73 @@ const copy = {
 };
 
 const stats = {
-  en: [["+25", "Active Clients"], ["+30", "Projects Delivered"], ["99.9%", "Reliability Rate"], ["24/7", "Technical Support"]],
-  id: [["+25", "Klien Aktif"], ["+30", "Project Selesai"], ["99.9%", "Reliability Rate"], ["24/7", "Technical Support"]],
+  en: [["IT Consulting", "Strategic Advisory"], ["Custom Software", "Business Application"], ["System Integration", "Connected Workflow"], ["Managed Support", "Operational Assistance"]],
+  id: [["IT Consulting", "Strategic Advisory"], ["Custom Software", "Business Application"], ["System Integration", "Connected Workflow"], ["Managed Support", "Operational Assistance"]],
 };
 
 const capabilities = {
   en: [
-    ["Consulting", "Strategic IT roadmaps designed for long-term scalability and efficiency."],
-    ["Development", "Custom software solutions built with cutting-edge tech stacks."],
-    ["Integration", "Seamlessly connecting legacy systems with modern platforms."],
-    ["Transformation", "Full-scale digital modernization for the modern business landscape."],
+    ["Business-first scope", "Every build starts from the workflow, not from a feature list."],
+    ["Clean product design", "Interfaces are structured so teams can read, decide, and act faster."],
+    ["Reliable engineering", "Systems are planned for maintainability, integration, and daily use."],
+    ["Support after launch", "We keep improving the system based on real team usage."],
   ],
   id: [
-    ["Konsultasi", "Roadmap IT strategis yang dirancang untuk skalabilitas dan efisiensi jangka panjang."],
-    ["Pengembangan", "Solusi software custom dengan stack teknologi modern dan siap berkembang."],
-    ["Integrasi", "Menghubungkan sistem lama dengan platform modern secara rapi dan stabil."],
-    ["Transformasi", "Modernisasi digital menyeluruh untuk kebutuhan bisnis masa kini."],
+    ["Scope berbasis bisnis", "Setiap sistem dimulai dari workflow, bukan dari daftar fitur yang terlalu panjang."],
+    ["Desain produk yang jelas", "Interface dibuat agar tim lebih mudah membaca data, mengambil keputusan, dan bekerja."],
+    ["Engineering yang stabil", "Sistem dirancang agar mudah dirawat, mudah diintegrasikan, dan siap dipakai harian."],
+    ["Support setelah launch", "Kami bantu evaluasi dan pengembangan berdasarkan penggunaan nyata di lapangan."],
   ],
 };
 
 const projects = {
   en: [
-    ["FinTech Ecosystem", "Enterprise financial management platform modernization."],
-    ["Logistics 4.0", "Real-time supply chain tracking with AI integration."],
-    ["Cloud Command", "Infrastructure observability dashboard for enterprise operations."],
-    ["Workspace Hub", "Digital collaboration platform for distributed teams."],
+    { title: "Finance Operations Dashboard", tag: "Dashboard", problem: "Monthly reports were spread across files and manual recaps.", solution: "We designed a dashboard that connects key finance data into one review flow.", result: "Management can read cash movement, receivables, and summary reports faster." },
+    { title: "Logistics Workflow System", tag: "Operations", problem: "Shipment updates were difficult to track across teams.", solution: "We built a workflow view for delivery status, notes, and handover history.", result: "The operations team gets clearer visibility from dispatch to completion." },
+    { title: "Cloud Monitoring Portal", tag: "Infrastructure", problem: "Technical issues were noticed late because logs were hard to monitor.", solution: "We created an internal portal for status, alerts, and service health summaries.", result: "Teams can respond earlier and explain incidents with clearer data." },
+    { title: "Team Collaboration Hub", tag: "Internal System", problem: "Project updates were scattered between chats, sheets, and documents.", solution: "We structured tasks, milestones, and team notes into one workspace.", result: "Leads can monitor progress without chasing updates across multiple tools." },
   ],
   id: [
-    ["Ekosistem FinTech", "Modernisasi platform manajemen finansial enterprise."],
-    ["Logistics 4.0", "Pelacakan supply chain real-time dengan integrasi AI."],
-    ["Cloud Command", "Dashboard observability infrastruktur untuk operasi enterprise."],
-    ["Workspace Hub", "Platform kolaborasi digital untuk tim terdistribusi."],
+    { title: "Dashboard Operasional Finance", tag: "Dashboard", problem: "Laporan bulanan tersebar di banyak file dan masih banyak rekap manual.", solution: "Kami merancang dashboard yang menyatukan data finance penting ke dalam satu alur review.", result: "Manajemen lebih cepat membaca cash movement, piutang, dan ringkasan laporan." },
+    { title: "Sistem Workflow Logistik", tag: "Operations", problem: "Update pengiriman sulit dipantau karena informasi tersebar di beberapa tim.", solution: "Kami membangun tampilan workflow untuk status delivery, catatan, dan riwayat handover.", result: "Tim operasional mendapat visibilitas lebih jelas dari dispatch sampai selesai." },
+    { title: "Portal Monitoring Cloud", tag: "Infrastructure", problem: "Issue teknis sering terlambat diketahui karena log dan status sulit dipantau.", solution: "Kami membuat portal internal untuk status, alert, dan ringkasan health service.", result: "Tim bisa merespons lebih awal dan menjelaskan incident dengan data yang lebih rapi." },
+    { title: "Team Collaboration Hub", tag: "Internal System", problem: "Update project tersebar di chat, sheet, dan dokumen terpisah.", solution: "Kami menyusun task, milestone, dan catatan tim ke dalam satu workspace.", result: "Lead bisa memantau progres tanpa mengejar update dari banyak tempat." },
   ],
 };
 
 const contactItems = {
   en: [["Phone Number", "+62 22 1234 5678"], ["Email Address", "hello@nexora.tech"], ["Website", "www.nexora.tech"], ["Global Headquarters", "Jl. Asia Afrika No. 12, Bandung, ID"]],
   id: [["Nomor Telepon", "+62 22 1234 5678"], ["Alamat Email", "hello@nexora.tech"], ["Website", "www.nexora.tech"], ["Kantor Pusat", "Jl. Asia Afrika No. 12, Bandung, ID"]],
+};
+
+const aboutReasons = {
+  en: [["Clear scope first", "We define what must be built, why it matters, and which workflow should be improved first."], ["Readable user experience", "Screens are arranged for real users, so information is easy to scan and actions are easy to find."], ["Built for daily operations", "The system is prepared for the people who will use it every day, not only for launch day."]],
+  id: [["Scope jelas sejak awal", "Kami menentukan apa yang perlu dibangun, kenapa penting, dan workflow mana yang harus diperbaiki lebih dulu."], ["User experience mudah dibaca", "Tampilan disusun untuk pengguna nyata, sehingga informasi mudah discan dan action mudah ditemukan."], ["Siap untuk operasional harian", "Sistem disiapkan untuk tim yang akan memakainya setiap hari, bukan hanya untuk hari launching."]],
+};
+
+const processSteps = {
+  en: [["01", "Discover", "Understand the business problem, current workflow, and expected outcome."], ["02", "Map", "Turn the problem into product scope, priority, and practical roadmap."], ["03", "Build", "Design, develop, test, and prepare the system for daily operations."], ["04", "Support", "Review usage, improve the system, and support the team after launch."]],
+  id: [["01", "Discover", "Memahami masalah bisnis, workflow saat ini, dan hasil yang ingin dicapai."], ["02", "Map", "Mengubah masalah menjadi scope produk, prioritas, dan roadmap yang praktis."], ["03", "Build", "Mendesain, mengembangkan, menguji, dan menyiapkan sistem untuk operasional."], ["04", "Support", "Mengevaluasi penggunaan, menyempurnakan sistem, dan mendampingi setelah launch."]],
+};
+
+const quickBriefs = {
+  en: ["Need a website", "Need a dashboard", "Need an internal system", "Need app integration"],
+  id: ["Butuh Website", "Butuh Dashboard", "Butuh Sistem Internal", "Butuh Integrasi Aplikasi"],
+};
+
+const coreTeam = {
+  en: [
+    { name: "Fanni", role: "CEO", text: "Leads business direction, client trust, and company priorities." },
+    { name: "Raul", role: "CTO", text: "Leads technology strategy, system architecture, and implementation quality." },
+    { name: "Rei", role: "COO", text: "Keeps delivery, operations, and team execution running clearly." },
+    { name: "Ghifar", role: "Head Sales", text: "Leads sales direction, client acquisition, and commercial communication." },
+  ],
+  id: [
+    { name: "Fanni", role: "CEO", text: "Memimpin arah bisnis, kepercayaan client, dan prioritas perusahaan." },
+    { name: "Raul", role: "CTO", text: "Memimpin strategi teknologi, arsitektur sistem, dan kualitas implementasi." },
+    { name: "Rei", role: "COO", text: "Menjaga delivery, operasional, dan eksekusi tim tetap jelas." },
+    { name: "Ghifar", role: "Head Sales", text: "Memimpin arah sales, akuisisi client, dan komunikasi komersial." },
+  ],
 };
 
 let appBuildLang = "id";
@@ -249,6 +291,16 @@ function link(page, label, className = "") {
   return `<a class="${className}" href="${item.url}" data-page="${item.path}">${label}</a>`;
 }
 
+function pageHero({ badge, title, lead, chips = [], align = "center" }) {
+  return `
+    <div class="page-hero ${align === "left" ? "page-hero-left" : ""}">
+      <span class="page-badge">${icon("spark")}${badge}</span>
+      <h1>${title}</h1>
+      ${lead ? `<p>${lead}</p>` : ""}
+      ${chips.length ? `<div class="page-chips">${chips.map((chip) => `<span>${chip}</span>`).join("")}</div>` : ""}
+    </div>`;
+}
+
 function currentPage() {
   const route = window.location.pathname.replace(/^\/+|\/+$/g, "");
   if (!route || route === "home") return "home";
@@ -277,27 +329,45 @@ function header(page) {
 
 function home() {
   const t = copy[lang];
+  const heroTitle = lang === "id" ? "Bangun sistem digital yang rapi, terintegrasi, dan siap dipakai tim." : "Build clean, scalable digital systems your team can actually use.";
+  const heroLead = lang === "id" ? "Nexora membantu bisnis merapikan workflow, menyambungkan data, dan membangun aplikasi operasional dari strategi sampai support." : "Nexora helps businesses clean up workflows, connect data, and build operational applications from strategy through support.";
+  const dashboardLabels = lang === "id"
+    ? ["Workflow", "Integrasi", "Support", "Planning", "Development", "Go Live"]
+    : ["Workflow", "Integration", "Support", "Planning", "Development", "Go Live"];
   return `
     <section class="page-section home-section page-enter">
       <div class="shell bento-grid">
         <article class="card hero-card">
-          <div>
+          <div class="hero-copy">
             <p class="overline">${t.home.overline}</p>
-            <h1>Nexora Technology</h1>
-            <p>${t.home.lead}</p>
+            <h1>${heroTitle}</h1>
+            <p>${heroLead}</p>
             <div class="button-row">
               ${link("services", `${t.home.primary} ${icon("arrow")}`, "primary-button")}
               ${link("contact", t.home.secondary, "ghost-button")}
             </div>
             <div class="hero-outcomes">
-              <span>${icon("check")} ${lang === "id" ? "Scope jelas sebelum development" : "Clear scope before development"}</span>
-              <span>${icon("check")} ${lang === "id" ? "UI siap dipakai tim operasional" : "UI ready for daily operations"}</span>
-              <span>${icon("check")} ${lang === "id" ? "Rilis pertama fokus ke value bisnis" : "First release focused on business value"}</span>
+              <span>${icon("check")} ${lang === "id" ? "Strategi digital yang jelas" : "Clear digital strategy"}</span>
+              <span>${icon("check")} ${lang === "id" ? "Sistem sesuai workflow bisnis" : "Systems built around business workflows"}</span>
+              <span>${icon("check")} ${lang === "id" ? "Support dari planning sampai operasional" : "Support from planning to operations"}</span>
             </div>
           </div>
-          <div class="watermark-n">N</div>
+          <div class="hero-dashboard" aria-hidden="true">
+            <div class="dashboard-top">
+              <span>Nexora OS</span>
+              <strong>Live Workflow</strong>
+            </div>
+            <div class="dashboard-metrics">
+              <span><strong>12+</strong>${lang === "id" ? "Sistem" : "Systems"}</span>
+              <span><strong>99%</strong>Uptime</span>
+            </div>
+            <div class="dashboard-flow">
+              ${dashboardLabels.map((label, i) => `<span class="flow-node node-${i + 1}">${label}</span>`).join("")}
+            </div>
+            <div class="dashboard-bars"><span></span><span></span><span></span><span></span></div>
+          </div>
         </article>
-        <aside class="card profile-strip"><span></span>${t.profile}<span></span></aside>
+        <aside class="card profile-strip"><span></span><strong>${t.profile}</strong><small>${lang === "id" ? "Strategi, aplikasi, integrasi, dan support dalam satu arah kerja." : "Strategy, apps, integration, and support in one working direction."}</small></aside>
         <aside class="card social-card">
           <p class="overline">Stay Connected</p><h3>${t.home.social}</h3>
           <div class="social-row"><button>${icon("link")}</button><button>${icon("globe")}</button><button>${icon("message")}</button><button>${icon("mail")}</button></div>
@@ -307,7 +377,7 @@ function home() {
         <article class="card capabilities-card">
           <div class="split-head"><div><p class="overline">${t.home.specialization}</p><h2>${t.home.capabilities}</h2></div><p>${t.home.capabilityLead}</p></div>
           <div class="capability-grid">${capabilities[lang].map(([title, text], i) => `<div class="mini-card"><div class="icon-box">${icon(["network", "code", "globe", "spark"][i])}</div><h3>${title}</h3><p>${text}</p></div>`).join("")}</div>
-          <div class="home-cta-band"><div><strong>${lang === "id" ? "Belum yakin mulai dari mana?" : "Not sure where to start?"}</strong><p>${lang === "id" ? "Kami bantu pilih scope pertama yang paling berdampak untuk bisnis Anda." : "We help define the first release that creates the most business value."}</p></div>${link("contact", `${lang === "id" ? "Diskusi 30 Menit" : "30-Minute Discovery"} ${icon("arrow")}`, "primary-button")}</div>
+          <div class="home-cta-band"><div><strong>${lang === "id" ? "Siap membangun sistem digital yang lebih rapi?" : "Ready to build a cleaner digital system?"}</strong><p>${lang === "id" ? "Nexora membantu bisnis Anda merancang, membangun, dan mengembangkan solusi teknologi sesuai kebutuhan operasional." : "Nexora helps your business design, build, and scale technology solutions based on real operational needs."}</p></div>${link("contact", `${lang === "id" ? "Diskusikan Kebutuhan Bisnis" : "Discuss Business Needs"} ${icon("arrow")}`, "primary-button")}</div>
         </article>
       </div>
     </section>`;
@@ -317,10 +387,21 @@ function about() {
   const t = copy[lang].about;
   return `
     <section class="page-section page-enter"><div class="shell">
-      <div class="section-title"><span>${t.summary}</span></div>
+      ${pageHero({
+        badge: t.summary,
+        title: lang === "id" ? "Tentang Nexora" : "About Nexora",
+        lead: lang === "id" ? "Tim teknologi yang membantu bisnis merapikan workflow, membangun sistem, dan menjaga project tetap jelas dari awal sampai support." : "A technology team that helps businesses clean up workflows, build systems, and keep projects clear from discovery to support.",
+        chips: lang === "id" ? ["5 Developer", "8 Sales", "4 Core Leader"] : ["5 Developers", "8 Sales", "4 Core Leaders"],
+      })}
       <div class="about-grid">
         <article class="card logo-panel"><img src="/logonexora-navbar.png" alt="Nexora Technology"><h3>Nexora Technology</h3><p>${t.established}</p></article>
-        <article class="card summary-panel"><h2>${t.title}</h2><p>${t.text}</p><div class="pill-row"><span>${icon("shield")} Certified Solutions</span><span>${icon("rocket")} Agile Execution</span></div></article>
+        <article class="card summary-panel"><h2>${t.title}</h2><p>${t.text}</p><div class="pill-row"><span>${icon("shield")} Technology Partner</span><span>${icon("rocket")} From Planning to Support</span></div></article>
+        <article class="card proof-card"><strong>5</strong><span>${lang === "id" ? "Developer untuk membangun dan menjaga kualitas sistem" : "Developers building and maintaining system quality"}</span></article>
+        <article class="card proof-card"><strong>8</strong><span>${lang === "id" ? "Sales untuk komunikasi dan kebutuhan client" : "Sales team for client needs and communication"}</span></article>
+        <article class="card proof-card"><strong>4</strong><span>${lang === "id" ? "Leader inti dengan tanggung jawab yang jelas" : "Core leaders with clear responsibilities"}</span></article>
+        <article class="card reasons-card"><p class="overline">${lang === "id" ? "Kenapa Nexora" : "Why Nexora"}</p><div class="reason-grid">${aboutReasons[lang].map(([title, text], i) => `<div class="reason-item"><div class="icon-box ${i === 1 ? "bright" : "blue"}">${icon(["network", "eye", "shield"][i])}</div><h3>${title}</h3><p>${text}</p></div>`).join("")}</div></article>
+        <article class="card process-card"><div class="split-head"><div><p class="overline">${lang === "id" ? "Cara Kerja" : "How We Work"}</p><h2>${lang === "id" ? "Dari masalah bisnis menjadi sistem yang siap digunakan" : "From business problem to a system ready for use"}</h2></div><p>${lang === "id" ? "Alur kerja dibuat sederhana agar client selalu tahu apa yang sedang dikerjakan, kenapa dikerjakan, dan hasil apa yang akan diterima." : "The workflow is kept simple so clients always know what is being done, why it matters, and what result to expect."}</p></div><div class="timeline-grid">${processSteps[lang].map(([num, title, text]) => `<div class="timeline-item"><span>${num}</span><h3>${title}</h3><p>${text}</p></div>`).join("")}</div></article>
+        <article class="card team-card"><div class="split-head"><div><p class="overline">${lang === "id" ? "Tim Inti" : "Core Team"}</p><h2>${lang === "id" ? "Orang-orang yang menjaga arah project tetap jelas" : "The people who keep each project clear"}</h2></div><p>${lang === "id" ? "Client tidak hanya bekerja dengan brand, tapi dengan tim yang punya peran jelas dalam leadership, teknologi, operasional, dan sales." : "Clients work with a team that has clear roles across leadership, technology, operations, and sales."}</p></div><div class="team-grid">${coreTeam[lang].map((person) => `<button class="team-member" type="button" data-team="${person.name}" data-role="${person.role}" data-bio="${person.text}"><div class="team-photo"><span>${person.name.slice(0, 1)}</span></div><h3>${person.name}</h3><span>${person.role}</span><p>${person.text}</p></button>`).join("")}</div></article>
         <article class="card vision-card"><div class="icon-box blue">${icon("eye")}</div><h3>${t.vision}</h3><p>${t.visionText}</p></article>
         <article class="card vision-card accent"><div class="icon-box bright">${icon("rocket")}</div><h3>${t.mission}</h3><p>${t.missionText}</p></article>
       </div>
@@ -331,13 +412,21 @@ function services() {
   const t = copy[lang].services;
   const list = apps[lang];
   const active = list[activeApp] || list[0];
+  const serviceFit = lang === "id"
+    ? ["Founder yang ingin mulai digitalisasi tanpa scope terlalu besar.", "Tim operasional yang butuh workflow lebih rapi.", "Bisnis yang ingin menyatukan data, proses, dan laporan."]
+    : ["Founders who want to start digitalization without oversized scope.", "Operations teams that need cleaner workflows.", "Businesses that want to connect data, process, and reporting."];
   return `
     <section class="au-section page-enter"><div class="shell">
-      <div class="au-header"><span class="au-overline">${icon("spark")}Nexora Apps</span><h2 class="au-title">${t.title}</h2><p class="au-subtitle">${t.lead}</p><p class="au-subtitle-2">${t.leadSub}</p></div>
+      ${pageHero({
+        badge: "Nexora Apps",
+        title: t.title,
+        lead: `${t.lead} ${t.leadSub}`,
+        chips: ["Operations", "Finance", "Sales", "Tools"],
+      })}
       <div class="au-main-card">
         <aside class="au-sidebar"><p class="au-sidebar-label">${t.sidebarLabel}</p>${list.map((item, i) => `<button class="au-sidebar-item${i === activeApp ? " active" : ""}" type="button" data-app="${i}"><span class="au-sidebar-name">${item.name}</span>${icon("arrow")}</button>`).join("")}</aside>
         <div class="au-detail">
-          <div class="au-detail-content"><span class="au-badge">${active.badge}</span><h3 class="au-app-title">${active.name}</h3><p class="au-app-subtitle">${active.subtitle}</p><p class="au-app-desc">${active.description}</p><ul class="au-features">${active.details.map((detail) => `<li>${icon("check")}${detail}</li>`).join("")}</ul></div>
+          <div class="au-detail-content"><span class="au-badge">${active.badge}</span><h3 class="au-app-title">${active.name}</h3><p class="au-app-subtitle">${active.subtitle}</p><p class="au-app-desc">${active.description}</p><div class="service-fit"><strong>${lang === "id" ? "Cocok untuk" : "Best for"}</strong>${serviceFit.map((item) => `<span>${icon("check")}${item}</span>`).join("")}</div><ul class="au-features">${active.details.map((detail) => `<li>${icon("check")}${detail}</li>`).join("")}</ul></div>
           <div class="au-mockup-wrap"><div class="au-mockup dash-bg-${active.id}"><div class="au-mockup-topbar"></div><div class="au-mockup-body"><div class="au-mockup-nav"><span></span><span></span><span></span><span></span><span></span></div><div class="au-mockup-content"><div class="au-mockup-bar w-60"></div><div class="au-mockup-bar w-80"></div><div class="au-mockup-bar w-40"></div><div class="au-mockup-grid"><div class="au-mockup-cell"></div><div class="au-mockup-cell"></div><div class="au-mockup-cell"></div><div class="au-mockup-cell wide"></div></div></div></div></div></div>
         </div>
       </div>
@@ -366,18 +455,37 @@ function screen(type, id) {
 function portfolio() {
   const t = copy[lang].portfolio;
   return `
-    <section class="page-section page-enter"><div class="shell portfolio-layout">
-      <article class="card showcase-card"><div class="card-head"><p class="overline">${t.badge}</p>${link("contact", `${t.view} ${icon("arrow")}`)}</div><div class="project-grid">${projects[lang].map(([title, text], i) => `<article class="project-card"><div class="project-visual visual-${i + 1}"></div><h3>${title}</h3><p>${text}</p></article>`).join("")}</div></article>
-      <aside class="card map-card"><h3>${icon("pin")} ${t.hq}</h3><div class="map-visual"><span></span></div><h4>${t.hqPlace}</h4><p>${t.hqText}</p></aside>
+    <section class="page-section page-enter"><div class="shell">
+      ${pageHero({
+        badge: t.badge,
+        title: lang === "id" ? "Project yang dibangun dari masalah bisnis nyata" : "Projects built from real business problems",
+        lead: lang === "id" ? "Setiap showcase disusun dari masalah, solusi, dan hasil agar client mudah melihat konteks pekerjaan Nexora." : "Each showcase is structured by problem, solution, and result so clients can understand the work clearly.",
+        chips: lang === "id" ? ["Dashboard", "Operations", "Infrastructure", "Internal System"] : ["Dashboard", "Operations", "Infrastructure", "Internal System"],
+      })}
+      <div class="portfolio-layout">
+      <article class="card showcase-card"><div class="card-head"><div><p class="overline">${t.badge}</p><h2>${lang === "id" ? "Contoh solusi yang dibangun dari masalah bisnis nyata" : "Examples of solutions built from real business problems"}</h2></div>${link("contact", `${lang === "id" ? "Diskusikan Project Serupa" : "Discuss Similar Project"} ${icon("arrow")}`)}</div><div class="project-grid">${projects[lang].map((project, i) => `<article class="project-card"><div class="project-visual visual-${i + 1}"><span>${project.tag}</span></div><h3>${project.title}</h3><div class="case-flow"><p><strong>${lang === "id" ? "Masalah" : "Problem"}</strong>${project.problem}</p><p><strong>${lang === "id" ? "Solusi" : "Solution"}</strong>${project.solution}</p><p><strong>${lang === "id" ? "Hasil" : "Result"}</strong>${project.result}</p></div></article>`).join("")}</div></article>
+      <aside class="card map-card"><h3>${icon("pin")} ${t.hq}</h3><div class="map-visual"><span></span></div><h4>${t.hqPlace}</h4><p>${t.hqText}</p><div class="portfolio-cta"><strong>${lang === "id" ? "Punya masalah serupa?" : "Have a similar problem?"}</strong><p>${lang === "id" ? "Ceritakan workflow Anda, kami bantu susun scope awal yang masuk akal." : "Tell us your workflow and we will help define a practical first scope."}</p>${link("contact", `${copy[lang].consult} ${icon("arrow")}`, "primary-button")}</div></aside>
+      </div>
     </div></section>`;
 }
 
 function contact() {
   const t = copy[lang].contact;
+  const labels = lang === "id"
+    ? { name: "Nama Lengkap", company: "Nama Perusahaan", email: "Email", phone: "Nomor WhatsApp", type: "Jenis Kebutuhan", budget: "Budget / Timeline", message: "Ceritakan Kebutuhan", budgetPlaceholder: "MVP 4 minggu / fleksibel" }
+    : { name: "Full Name", company: "Company Name", email: "Email", phone: "WhatsApp Number", type: "Project Type", budget: "Budget / Timeline", message: "Tell Us the Need", budgetPlaceholder: "MVP in 4 weeks / flexible" };
   return `
-    <section class="page-section contact-section page-enter"><div class="shell contact-grid">
-      <aside class="contact-info"><span class="soft-pill">${t.badge}</span><h2>${t.title}</h2><p>${t.lead}</p><h3>${t.info}</h3><div class="info-list">${contactItems[lang].map(([label, value], i) => `<div class="info-item"><div class="round-icon">${icon(["phone","mail","globe","pin"][i])}</div><div><span>${label}</span><strong>${value}</strong></div></div>`).join("")}</div><div class="contact-map"><div class="pin">${icon("pin")}</div><span>${t.map}</span></div></aside>
-      <div class="contact-side"><form class="card contact-form"><h2>${t.formTitle}</h2><div class="form-grid"><label>Full Name<input placeholder="John Doe"></label><label>Company Name<input placeholder="Acme Inc."></label><label>Email Address<input placeholder="john@example.com"></label><label>Phone Number<input placeholder="+62 22..."></label></div><label>Project Type<select><option>Software Development</option><option>Digital Transformation</option><option>Cloud Advisory</option></select></label><label>Message<textarea placeholder="${t.messagePlaceholder}"></textarea></label><button class="primary-button form-button" type="button">${t.send} ${icon("arrow")}</button><p class="privacy">${t.privacy} ${link("home", "Privacy Policy")}.</p></form><div class="card trust-card"><div class="avatar-row"><span></span><span></span><span></span></div><div><h3>${t.trust}</h3><p>${t.reply}</p></div></div></div>
+    <section class="page-section contact-section page-enter"><div class="shell">
+      ${pageHero({
+        badge: t.badge,
+        title: t.title,
+        lead: t.lead,
+        chips: quickBriefs[lang],
+      })}
+      <div class="contact-grid">
+      <aside class="contact-info"><div class="quick-brief"><strong>${lang === "id" ? "Mulai dari kebutuhan yang paling dekat" : "Start from the closest need"}</strong><div>${quickBriefs[lang].map((item) => `<span>${item}</span>`).join("")}</div></div><h3>${t.info}</h3><div class="info-list">${contactItems[lang].map(([label, value], i) => `<div class="info-item"><div class="round-icon">${icon(["phone","mail","globe","pin"][i])}</div><div><span>${label}</span><strong>${value}</strong></div></div>`).join("")}</div><div class="contact-map"><div class="pin">${icon("pin")}</div><span>${t.map}</span></div></aside>
+      <div class="contact-side"><form class="card contact-form"><h2>${t.formTitle}</h2><p class="form-lead">${lang === "id" ? "Tidak perlu brief panjang. Tulis masalahnya dulu, nanti kami bantu rapikan menjadi scope." : "No long brief needed. Share the problem first, then we help turn it into a clear scope."}</p><div class="form-grid"><label>${labels.name}<input placeholder="John Doe"></label><label>${labels.company}<input placeholder="Acme Inc."></label><label>${labels.email}<input placeholder="john@example.com"></label><label>${labels.phone}<input placeholder="+62 812..."></label></div><div class="form-grid"><label>${labels.type}<select><option>Software Development</option><option>Dashboard / Reporting</option><option>Website / Company Profile</option><option>System Integration</option></select></label><label>${labels.budget}<input placeholder="${labels.budgetPlaceholder}"></label></div><label>${labels.message}<textarea placeholder="${t.messagePlaceholder}"></textarea></label><button class="primary-button form-button" type="button">${t.send} ${icon("arrow")}</button><p class="privacy">${t.privacy} ${link("home", "Privacy Policy")}.</p></form><div class="card trust-card"><div class="avatar-row"><span></span><span></span><span></span></div><div><h3>${t.trust}</h3><p>${t.reply}</p></div>${link("contact", `WhatsApp ${icon("arrow")}`, "whatsapp-button")}</div></div>
+      </div>
     </div></section>`;
 }
 
@@ -433,6 +541,18 @@ function bindEvents() {
       menu.setAttribute("aria-expanded", String(open));
     });
   }
+  document.querySelectorAll("[data-team]").forEach((el) => {
+    el.addEventListener("click", () => {
+      const overlay = document.createElement("div");
+      overlay.className = "team-overlay";
+      overlay.innerHTML = `<button class="team-overlay-close" type="button" aria-label="Close">×</button><div class="team-overlay-card"><div class="team-overlay-photo"><span>${el.dataset.team.slice(0, 1)}</span></div><div><p class="overline">${lang === "id" ? "Tim Inti Nexora" : "Nexora Core Team"}</p><h2>${el.dataset.team}</h2><strong>${el.dataset.role}</strong><p>${el.dataset.bio}</p></div></div>`;
+      document.body.appendChild(overlay);
+      const close = () => overlay.remove();
+      overlay.addEventListener("click", (event) => {
+        if (event.target === overlay || event.target.closest(".team-overlay-close")) close();
+      });
+    });
+  });
 }
 
 window.addEventListener("popstate", render);
