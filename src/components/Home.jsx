@@ -19,6 +19,11 @@ export default function Home({ lang }) {
               <PageLink className="primary-button" page="services">{t.home.primary} <Icon type="arrow" /></PageLink>
               <PageLink className="ghost-button" page="contact">{t.home.secondary}</PageLink>
             </div>
+            <div className="hero-outcomes">
+              <span><Icon type="check" /> {lang === "id" ? "Scope jelas sebelum development" : "Clear scope before development"}</span>
+              <span><Icon type="check" /> {lang === "id" ? "UI siap dipakai tim operasional" : "UI ready for daily operations"}</span>
+              <span><Icon type="check" /> {lang === "id" ? "Rilis pertama fokus ke value bisnis" : "First release focused on business value"}</span>
+            </div>
           </div>
           <div className="watermark-n">N</div>
         </article>
@@ -72,6 +77,13 @@ export default function Home({ lang }) {
                 <p>{text}</p>
               </div>
             ))}
+          </div>
+          <div className="home-cta-band">
+            <div>
+              <strong>{lang === "id" ? "Belum yakin mulai dari mana?" : "Not sure where to start?"}</strong>
+              <p>{lang === "id" ? "Kami bantu pilih scope pertama yang paling berdampak untuk bisnis Anda." : "We help define the first release that creates the most business value."}</p>
+            </div>
+            <PageLink className="primary-button" page="contact">{lang === "id" ? "Diskusi 30 Menit" : "30-Minute Discovery"} <Icon type="arrow" /></PageLink>
           </div>
         </article>
       </div>

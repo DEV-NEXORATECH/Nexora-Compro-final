@@ -320,6 +320,33 @@ svg {
   margin-top: 28px;
 }
 
+.hero-outcomes {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 26px;
+}
+
+.hero-outcomes span {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 36px;
+  padding: 0 13px;
+  border: 1px solid rgba(0, 91, 172, .12);
+  border-radius: 999px;
+  color: #244c73;
+  background: rgba(255, 255, 255, .72);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.hero-outcomes svg {
+  width: 15px;
+  height: 15px;
+  color: var(--blue);
+}
+
 .profile-strip {
   min-height: 78px;
   padding: 0 16px;
@@ -435,6 +462,31 @@ svg {
   gap: 24px;
 }
 
+.home-cta-band {
+  margin-top: 34px;
+  padding: 24px;
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+  align-items: center;
+  border: 1px solid rgba(0, 91, 172, .14);
+  border-radius: 16px;
+  background:
+    linear-gradient(135deg, rgba(255,255,255,.92), rgba(234,244,255,.92));
+}
+
+.home-cta-band strong {
+  display: block;
+  color: var(--navy);
+  font: 800 22px/1.2 "Plus Jakarta Sans", sans-serif;
+  margin-bottom: 6px;
+}
+
+.home-cta-band p {
+  margin: 0;
+  color: var(--muted);
+}
+
 .mini-card,
 .service-card {
   padding: 28px 24px;
@@ -467,7 +519,7 @@ svg {
 .section-title,
 .large-title {
   text-align: center;
-  margin: 0 auto 52px;
+  margin: 0 auto 46px;
 }
 
 .section-title span,
@@ -501,6 +553,14 @@ svg {
   display: grid;
   grid-template-columns: .9fr 1.35fr 1.35fr;
   gap: 24px;
+}
+
+.about-grid .card,
+.contact-form,
+.trust-card,
+.showcase-card,
+.map-card {
+  border-radius: 16px;
 }
 
 .logo-panel {
@@ -1490,8 +1550,8 @@ svg {
 
 .contact-info h2 {
   margin: 26px 0 18px;
-  font-size: 22px;
-  font-weight: 500;
+  color: var(--navy);
+  font: 800 clamp(32px, 4vw, 48px)/1.05 "Plus Jakarta Sans", sans-serif;
 }
 
 .contact-info h3 {
@@ -1568,7 +1628,8 @@ svg {
 
 .contact-form h2 {
   margin: 0 0 34px;
-  font-weight: 500;
+  color: var(--navy);
+  font: 800 30px/1.15 "Plus Jakarta Sans", sans-serif;
 }
 
 .form-grid {
