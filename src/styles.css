@@ -4337,6 +4337,196 @@ p,
   }
 }
 
+/* Responsive layout consistency pass */
+.shell,
+.home-section .shell {
+  width: min(1280px, calc(100% - 72px));
+}
+
+.page-section,
+.au-section,
+.home-section {
+  padding-top: 58px;
+  padding-bottom: 86px;
+}
+
+.page-hero {
+  max-width: 860px;
+  margin-bottom: 48px;
+}
+
+.page-hero h1,
+.au-title,
+.section-title span {
+  font-size: clamp(42px, 4.4vw, 64px);
+  line-height: 1.05;
+}
+
+.page-hero p {
+  font-size: 17px;
+}
+
+.card,
+.au-main-card,
+.sc-card,
+.sc-pricing-card,
+.project-card,
+.team-member,
+.reason-item,
+.timeline-item {
+  border-radius: 8px;
+  box-shadow: 0 16px 42px rgba(20, 76, 140, .075);
+}
+
+.about-grid,
+.home-section .bento-grid,
+.portfolio-layout,
+.contact-grid,
+.project-grid,
+.reason-grid,
+.timeline-grid,
+.team-grid,
+.sc-grid,
+.sc-pricing-grid {
+  gap: 20px;
+}
+
+.home-section .hero-card {
+  padding: 56px;
+}
+
+.home-section .profile-strip,
+.home-section .social-card {
+  min-height: 156px;
+}
+
+.home-section .intro-card {
+  grid-column: span 5;
+  padding: 38px;
+}
+
+.home-section .capabilities-card {
+  grid-column: span 7;
+  padding: 38px;
+}
+
+.home-section .capabilities-card .split-head {
+  margin-bottom: 24px;
+}
+
+.home-section .capability-grid {
+  gap: 14px;
+}
+
+.home-section .home-cta-band {
+  min-height: 0;
+  padding: 24px;
+}
+
+.showcase-card,
+.map-card,
+.summary-panel,
+.reasons-card,
+.process-card,
+.team-card,
+.contact-form,
+.trust-card {
+  padding: 38px;
+}
+
+.project-card {
+  min-height: 0;
+}
+
+.project-visual {
+  min-height: 150px;
+}
+
+.project-card h3 {
+  margin: 20px 20px 12px;
+}
+
+.case-flow {
+  gap: 10px;
+  padding: 0 20px 22px;
+}
+
+.case-flow p {
+  padding: 12px;
+}
+
+.contact-grid {
+  grid-template-columns: minmax(360px, .9fr) minmax(0, 1.1fr);
+}
+
+.contact-info h3 {
+  margin-top: 32px;
+}
+
+.contact-map {
+  margin-top: 42px;
+}
+
+.au-main-card {
+  border-radius: 8px;
+}
+
+@media (min-width: 1500px) {
+  .shell,
+  .home-section .shell {
+    width: min(1360px, calc(100% - 96px));
+  }
+}
+
+@media (max-width: 1100px) {
+  .shell,
+  .home-section .shell {
+    width: min(100% - 44px, 1280px);
+  }
+
+  .home-section .intro-card,
+  .home-section .capabilities-card {
+    grid-column: 1 / -1;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .shell,
+  .home-section .shell {
+    width: min(100% - 28px, 1280px);
+  }
+
+  .page-section,
+  .au-section,
+  .home-section {
+    padding-top: 34px;
+    padding-bottom: 58px;
+  }
+
+  .page-hero h1,
+  .au-title,
+  .section-title span {
+    font-size: 34px;
+  }
+
+  .showcase-card,
+  .map-card,
+  .summary-panel,
+  .reasons-card,
+  .process-card,
+  .team-card,
+  .contact-form,
+  .trust-card,
+  .home-section .intro-card,
+  .home-section .capabilities-card {
+    padding: 24px;
+  }
+}
+
 /* Homepage desktop composition fix */
 .home-section {
   padding: 56px 0 90px;
